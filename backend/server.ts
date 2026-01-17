@@ -1,0 +1,30 @@
+import express from "express";
+import mongoose from "mongoose";
+// import rateLimit from "express-rate-limit"; Use??
+//import cors from "cors";
+//import helmet from "helmet"; Use??
+
+// const apiRouter = require("./src/routes/index"); use later
+
+
+// MongoDB connection
+//const mongoDB = process.env.MONGODB_URI ?? "mongodb://localhost:27017/local-lib"; //check later
+
+const app = express();
+
+app.use(express.json());
+app.use(express.urlencoded({ extended: false }));
+
+//app.use(mediaTypeValidator); later
+
+// routes
+//app.use("/api", apiRouter); // later
+
+app.get("/", (_req, res) => {
+    res.status(200).send("OK");
+  });
+  
+  const port = Number(process.env.PORT ?? 4001);
+  app.listen(port, () => {
+    console.log(`Server listening: http://localhost:${port}`);
+  });
