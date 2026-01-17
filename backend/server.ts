@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 //import cors from "cors";
 //import helmet from "helmet"; Use??
 
-// const apiRouter = require("./src/routes/index"); use later
+import apiRouter from "./src/routes/index.js";  //index.tsがindex.jsに変換されるらしい
 
 
 // MongoDB connection
@@ -18,7 +18,7 @@ app.use(express.urlencoded({ extended: false }));
 //app.use(mediaTypeValidator); later
 
 // routes
-//app.use("/api", apiRouter); // later
+app.use("/api", apiRouter); 
 
 app.get("/", (_req, res) => {
     res.status(200).send("OK");
