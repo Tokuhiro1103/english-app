@@ -1,14 +1,18 @@
 import express from "express";
 import mongoose from "mongoose";
+import dotenv from "dotenv";
 // import rateLimit from "express-rate-limit"; Use??
 //import cors from "cors";
 //import helmet from "helmet"; Use??
 
+dotenv.config();
 import apiRouter from "./src/routes/index.js";  //index.tsがindex.jsに変換されるらしい
 
 
 // MongoDB connection
-//const mongoDB = process.env.MONGODB_URI ?? "mongodb://localhost:27017/local-lib"; //check later
+const mongoDB = process.env.MONGODB_URI; //check later
+
+
 
 const app = express();
 

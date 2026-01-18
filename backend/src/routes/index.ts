@@ -1,7 +1,7 @@
 import express from "express";
 
 import AuthenticationRouter from "./auth.js";
-import UserRouter from "./user.js";
+import UserRouter from "./userDummy.js";
 import TestSessionRouter from "./testSession.js";
 import WordRouter from "./word.js";
 
